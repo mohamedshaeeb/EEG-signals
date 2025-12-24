@@ -1,0 +1,2 @@
+# EEG-signals
+Emotional recognition 
